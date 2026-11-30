@@ -12,6 +12,21 @@ app for learning sound-to-letter correspondences. In the app answer an assessmen
 go back to this app. Now, the student's recall probability of that knowledge item will be 
 updated, and its _recall probability_ will appear in the UI in the form of number of stars.
 
+### Literacy Skills
+
+Select a skill in the navigation drawer to see the student's mastery of it:
+
+| Skill | Items listed | Assessment events |
+| --- | --- | --- |
+| [`PHONEMIC_AWARENESS`](https://github.com/elimu-ai/wiki/blob/main/literacy-skills/PHONEMIC_AWARENESS.md) | Sounds | Literacy assessment events with content type `SOUND` |
+| [`LETTER_IDENTIFICATION`](https://github.com/elimu-ai/wiki/blob/main/literacy-skills/LETTER_IDENTIFICATION.md) | Letter-sounds | Letter-sound assessment events |
+| [`FAMILIAR_WORD_READING`](https://github.com/elimu-ai/wiki/blob/main/literacy-skills/FAMILIAR_WORD_READING.md) | Words | Word assessment events |
+
+> [!NOTE]
+> The mastery of a sound is only updated by `PHONEMIC_AWARENESS` assessment events that the
+> Analytics app has stored with the sound's ID as content ID and `SOUND` as content type. The
+> Analytics app does not yet store these two fields for `PHONEMIC_AWARENESS` events.
+
 ### Recall Probability
 
 The recall probability will drop over time. So after a few minutes, you will see the mastery 
