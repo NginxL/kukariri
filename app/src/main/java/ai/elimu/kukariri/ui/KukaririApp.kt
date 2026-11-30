@@ -3,6 +3,7 @@ package ai.elimu.kukariri.ui
 import ai.elimu.kukariri.FamiliarWordsViewModel
 import ai.elimu.kukariri.LetterSoundsViewModel
 import ai.elimu.kukariri.LiteracySkill
+import ai.elimu.kukariri.PhonemicAwarenessViewModel
 import ai.elimu.kukariri.R
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.Box
@@ -40,6 +41,7 @@ import kotlinx.coroutines.launch
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun KukaririApp(
+    phonemicAwarenessViewModel: PhonemicAwarenessViewModel,
     letterSoundsViewModel: LetterSoundsViewModel,
     familiarWordsViewModel: FamiliarWordsViewModel
 ) {
@@ -95,6 +97,8 @@ fun KukaririApp(
                     .padding(innerPadding)
             ) {
                 when (selectedSkill) {
+                    LiteracySkill.PHONEMIC_AWARENESS ->
+                        PhonemicAwarenessScreen(phonemicAwarenessViewModel)
                     LiteracySkill.LETTER_IDENTIFICATION -> LetterSoundsScreen(letterSoundsViewModel)
                     LiteracySkill.FAMILIAR_WORD_READING -> FamiliarWordsScreen(familiarWordsViewModel)
                 }

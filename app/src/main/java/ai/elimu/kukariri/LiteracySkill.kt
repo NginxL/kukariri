@@ -7,6 +7,7 @@ import androidx.annotation.StringRes
  * navigation drawer.
  */
 enum class LiteracySkill(@StringRes val labelResId: Int) {
+    PHONEMIC_AWARENESS(R.string.skill_phonemic_awareness),
     LETTER_IDENTIFICATION(R.string.skill_letter_identification),
     FAMILIAR_WORD_READING(R.string.skill_familiar_word_reading)
 }

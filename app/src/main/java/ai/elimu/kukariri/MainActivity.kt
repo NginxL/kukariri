@@ -18,6 +18,7 @@ class MainActivity : ComponentActivity() {
         private const val TAG = "MainActivity"
     }
 
+    private val phonemicAwarenessViewModel: PhonemicAwarenessViewModel by viewModels()
     private val letterSoundsViewModel: LetterSoundsViewModel by viewModels()
     private val familiarWordsViewModel: FamiliarWordsViewModel by viewModels()
 
@@ -33,7 +34,11 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             KukaririTheme {
-                KukaririApp(letterSoundsViewModel, familiarWordsViewModel)
+                KukaririApp(
+                    phonemicAwarenessViewModel,
+                    letterSoundsViewModel,
+                    familiarWordsViewModel
+                )
             }
         }
     }
@@ -43,6 +48,7 @@ class MainActivity : ComponentActivity() {
         super.onStart()
 
         // Reload the masteries every time the student returns to the app
+        phonemicAwarenessViewModel.load()
         letterSoundsViewModel.load()
         familiarWordsViewModel.load()
     }
