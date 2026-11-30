@@ -8,6 +8,7 @@
     <uses-permission android:name="${analyticsApplicationId}.provider.READ" />
 
     <queries>
+        <provider android:authorities="${analyticsApplicationId}.provider.literacy_assessment_event_provider" />
         <provider android:authorities="${analyticsApplicationId}.provider.word_assessment_event_provider" />
         <provider android:authorities="${contentProviderApplicationId}.provider.word_provider" />
     </queries>
