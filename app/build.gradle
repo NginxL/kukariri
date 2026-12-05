@@ -3,7 +3,6 @@ import java.util.regex.Pattern
 
 apply plugin: 'com.android.application'
 apply plugin: 'com.mxalbert.gradle.jacoco-android'
-apply plugin: 'dagger.hilt.android.plugin'
 apply plugin: 'org.jetbrains.kotlin.android'
 apply plugin: 'org.jetbrains.kotlin.plugin.compose'
 apply plugin: 'kotlin-kapt'
@@ -73,8 +72,6 @@ dependencies {
     implementation libs.androidx.lifecycle.runtime.compose
 
     implementation libs.kotlin.stdlib
-    implementation libs.hilt.android
-    kapt libs.hilt.compiler
 
     testImplementation libs.junit
 
