@@ -23,12 +23,6 @@
         android:theme="@style/Theme.Kukariri">
 
         <activity
-            android:name=".assessment.AssessmentCompletedActivity"
-            android:theme="@style/AppTheme.NoTitle.Fullscreen" />
-        <activity
-            android:name=".assessment.WordAssessmentActivity"
-            android:theme="@style/AppTheme.NoTitle.Fullscreen" />
-        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

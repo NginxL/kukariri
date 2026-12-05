@@ -1,9 +1,7 @@
 package ai.elimu.kukariri
 
-import ai.elimu.kukariri.assessment.WordAssessmentActivity
 import ai.elimu.kukariri.ui.KukaririApp
 import ai.elimu.kukariri.ui.KukaririTheme
-import android.content.Intent
 import android.os.Bundle
 import android.util.Log
 import androidx.activity.ComponentActivity
@@ -52,16 +50,4 @@ class MainActivity : ComponentActivity() {
         letterSoundsViewModel.load()
         familiarWordsViewModel.load()
     }
-
-//    override fun onStart() {
-//        Log.i(TAG, "onStart")
-//        super.onStart()
-//
-//        val wordAssessmentActivityIntent = Intent(
-//            applicationContext,
-//            WordAssessmentActivity::class.java
-//        )
-//        startActivity(wordAssessmentActivityIntent)
-//        finish()
-//    }
 }
