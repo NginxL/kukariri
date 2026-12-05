@@ -1,7 +1,5 @@
 <resources>
     <string name="app_name">Pag-alaala</string>
-    <string name="easy">😀\nmadali</string>
-    <string name="difficult">🤷\nmahirap</string>
     <string name="recall_probability_toast">Posibilidad na maalala: %1$d%%</string>
     <string name="skill_phonemic_awareness">🎼 Kamalayang ponemiko</string>
     <string name="skill_letter_identification">🔡 Pagkilala ng titik</string>
