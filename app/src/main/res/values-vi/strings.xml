@@ -1,7 +1,5 @@
 <resources>
     <string name="app_name">Ghi nhớ</string>
-    <string name="easy">😀\nDễ</string>
-    <string name="difficult">🤷\nKhó</string>
     <string name="recall_probability_toast">Xác suất gợi nhớ: %1$d%%</string>
     <string name="skill_phonemic_awareness">🎼 Nhận biết âm vị</string>
     <string name="skill_letter_identification">🔡 Nhận diện chữ cái</string>
